@@ -20,12 +20,12 @@ rev = "089e73272bff2a97131736c54c07511425a69ed6"
 
 [[dependencies]]
 name = "hashmap"
-version = "2.1.0"
-path = ".fixlang/deps/hashmap_2.1.0"
+version = "2.2.0"
+path = ".fixlang/deps/hashmap_2.2.0"
 
 [dependencies.git]
 repo = "https://github.com/tttmmmyyyy/fixlang-hashmap.git"
-rev = "718607174a1cd5afff619558718fc583d29434b8"
+rev = "2eefc6b3bd9cbc99d066c6649db96988b8db494c"
 
 [[dependencies]]
 name = "hashset"
@@ -38,39 +38,39 @@ rev = "e74cb421325854983acf1120d0078dc1737a45a6"
 
 [[dependencies]]
 name = "minilib-app"
-version = "0.9.0"
-path = ".fixlang/deps/minilib-app_0.9.0"
+version = "0.10.0"
+path = ".fixlang/deps/minilib-app_0.10.0"
 
 [dependencies.git]
 repo = "https://github.com/pt9999/fixlang-minilib-app.git"
-rev = "60624cfa6c10012a3b4aa111a97c9cbc8674e66b"
+rev = "eb2e5eb2e143ce90696a859736b7cfa188062d6e"
 
 [[dependencies]]
 name = "minilib-binary"
-version = "0.8.0"
-path = ".fixlang/deps/minilib-binary_0.8.0"
+version = "0.9.0"
+path = ".fixlang/deps/minilib-binary_0.9.0"
 
 [dependencies.git]
 repo = "https://github.com/pt9999/fixlang-minilib-binary.git"
-rev = "b44db583ed009437909a88754e68dd5279c55f59"
+rev = "325a34e548eac90256c2f0cc7eb6d668a3ffc97a"
 
 [[dependencies]]
 name = "minilib-common"
-version = "0.15.2"
-path = ".fixlang/deps/minilib-common_0.15.2"
+version = "0.16.0"
+path = ".fixlang/deps/minilib-common_0.16.0"
 
 [dependencies.git]
 repo = "https://github.com/pt9999/fixlang-minilib-common.git"
-rev = "81038f9956881b9d8e0f46859232e90da5d154ea"
+rev = "32fdac590842eac49a518706cae88c50069c5b8d"
 
 [[dependencies]]
 name = "minilib-io"
-version = "0.10.1"
-path = ".fixlang/deps/minilib-io_0.10.1"
+version = "0.11.0"
+path = ".fixlang/deps/minilib-io_0.11.0"
 
 [dependencies.git]
 repo = "https://github.com/pt9999/fixlang-minilib-io.git"
-rev = "2fab3eb2962d6f1247d1e0ba8272e0a50743a4b7"
+rev = "6e2315fe71993d8ea35af73d7237d5d0a91c7f73"
 
 [[dependencies]]
 name = "time"

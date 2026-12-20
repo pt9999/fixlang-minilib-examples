@@ -20,57 +20,57 @@ rev = "089e73272bff2a97131736c54c07511425a69ed6"
 
 [[dependencies]]
 name = "hashmap"
-version = "2.1.0"
-path = ".fixlang/deps/hashmap_2.1.0"
+version = "2.2.0"
+path = ".fixlang/deps/hashmap_2.2.0"
 
 [dependencies.git]
 repo = "https://github.com/tttmmmyyyy/fixlang-hashmap.git"
-rev = "718607174a1cd5afff619558718fc583d29434b8"
+rev = "2eefc6b3bd9cbc99d066c6649db96988b8db494c"
 
 [[dependencies]]
 name = "minilib-app"
-version = "0.9.0"
-path = ".fixlang/deps/minilib-app_0.9.0"
+version = "0.10.0"
+path = ".fixlang/deps/minilib-app_0.10.0"
 
 [dependencies.git]
 repo = "https://github.com/pt9999/fixlang-minilib-app.git"
-rev = "60624cfa6c10012a3b4aa111a97c9cbc8674e66b"
+rev = "eb2e5eb2e143ce90696a859736b7cfa188062d6e"
 
 [[dependencies]]
 name = "minilib-collection"
-version = "0.10.0"
-path = ".fixlang/deps/minilib-collection_0.10.0"
+version = "0.11.0"
+path = ".fixlang/deps/minilib-collection_0.11.0"
 
 [dependencies.git]
 repo = "https://github.com/pt9999/fixlang-minilib-collection.git"
-rev = "399dec930d34c77055ffaee1b4c29c1417c6064b"
+rev = "8f51b7e542100b935cba2eb1768e77552ef9f7f2"
 
 [[dependencies]]
 name = "minilib-common"
-version = "0.15.2"
-path = ".fixlang/deps/minilib-common_0.15.2"
+version = "0.16.0"
+path = ".fixlang/deps/minilib-common_0.16.0"
 
 [dependencies.git]
 repo = "https://github.com/pt9999/fixlang-minilib-common.git"
-rev = "81038f9956881b9d8e0f46859232e90da5d154ea"
+rev = "32fdac590842eac49a518706cae88c50069c5b8d"
 
 [[dependencies]]
 name = "minilib-json"
-version = "0.8.0"
-path = ".fixlang/deps/minilib-json_0.8.0"
+version = "0.9.0"
+path = ".fixlang/deps/minilib-json_0.9.0"
 
 [dependencies.git]
 repo = "https://github.com/pt9999/fixlang-minilib-json.git"
-rev = "681a26712061f6bdbc68ae5ada09e265edd30e43"
+rev = "e5f42b8d9807505013ea8b355e46f5ca7164c4d1"
 
 [[dependencies]]
 name = "minilib-text"
-version = "0.11.1"
-path = ".fixlang/deps/minilib-text_0.11.1"
+version = "0.12.0"
+path = ".fixlang/deps/minilib-text_0.12.0"
 
 [dependencies.git]
 repo = "https://github.com/pt9999/fixlang-minilib-text.git"
-rev = "5bb77baeac69c52833b6d1760521d178aaf3a081"
+rev = "cb115ab616a37ee096dee75676ec1e325a0856ae"
 
 [[dependencies]]
 name = "time"

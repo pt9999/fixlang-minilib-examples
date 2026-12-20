@@ -20,30 +20,30 @@ rev = "089e73272bff2a97131736c54c07511425a69ed6"
 
 [[dependencies]]
 name = "hashmap"
-version = "2.1.0"
-path = ".fixlang/deps/hashmap_2.1.0"
+version = "2.2.0"
+path = ".fixlang/deps/hashmap_2.2.0"
 
 [dependencies.git]
 repo = "https://github.com/tttmmmyyyy/fixlang-hashmap.git"
-rev = "718607174a1cd5afff619558718fc583d29434b8"
+rev = "2eefc6b3bd9cbc99d066c6649db96988b8db494c"
 
 [[dependencies]]
 name = "minilib-app"
-version = "0.9.0"
-path = ".fixlang/deps/minilib-app_0.9.0"
+version = "0.10.0"
+path = ".fixlang/deps/minilib-app_0.10.0"
 
 [dependencies.git]
 repo = "https://github.com/pt9999/fixlang-minilib-app.git"
-rev = "60624cfa6c10012a3b4aa111a97c9cbc8674e66b"
+rev = "eb2e5eb2e143ce90696a859736b7cfa188062d6e"
 
 [[dependencies]]
 name = "minilib-common"
-version = "0.15.2"
-path = ".fixlang/deps/minilib-common_0.15.2"
+version = "0.16.0"
+path = ".fixlang/deps/minilib-common_0.16.0"
 
 [dependencies.git]
 repo = "https://github.com/pt9999/fixlang-minilib-common.git"
-rev = "81038f9956881b9d8e0f46859232e90da5d154ea"
+rev = "32fdac590842eac49a518706cae88c50069c5b8d"
 
 [[dependencies]]
 name = "regexp"
